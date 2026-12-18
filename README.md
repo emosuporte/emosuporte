@@ -4,7 +4,7 @@
 
 # Olá, eu sou o Emerson Abreu Marques 👋
 
-### Desenvolvedor de software & fundador da Vértice — IA e SaaS para pequenos negócios
+### Desenvolvedor de software & fundador da Vértice e da NODEXY — IA e SaaS para pequenos negócios
 
 [![Aura IA](https://img.shields.io/badge/Aura_IA-plataforma-0e7c66?style=for-the-badge)](https://www.aura-ia-assistante.com.br/apresentacao.html)
 [![YouTube](https://img.shields.io/badge/YouTube-SaaS_na_Prática-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SaaSNaPraticaBR)
@@ -14,6 +14,7 @@
 
 ## 🚀 O que eu construo
 
+- 🏢 **NODEXY** — startup de desenvolvimento de software com um grupo de desenvolvedores, criando produtos digitais e soluções sob medida para empresas.
 - 🤖 **Aura IA Assistante** — SaaS com 31 agentes de IA para profissionais de estética e saúde integrativa: prontuário eletrônico, receitas digitais com assinatura e QR Code, gestão de pacientes e exames.
 - 🛒 **CRM para lojas** — catálogo, orçamento e ordem de serviço respondendo clientes pelo Instagram e WhatsApp.
 - ⚙️ **Automações para pequenos negócios** — atendimento, orçamentos e processos que economizam horas toda semana.
