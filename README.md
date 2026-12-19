@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Olá, eu sou o Emerson Abreu Marques 👋
+# Olá, eu sou o Emerson - Nodexy 👋
 
 ### Desenvolvedor de software & fundador da Vértice e da NODEXY — IA e SaaS para pequenos negócios
 
